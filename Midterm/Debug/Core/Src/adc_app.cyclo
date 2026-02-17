@@ -1,0 +1,5 @@
+../Core/Src/adc_app.c:9:17:adc_latest_index	2
+../Core/Src/adc_app.c:17:6:adc_app_init	1
+../Core/Src/adc_app.c:22:6:adc_app_update	2
+../Core/Src/adc_app.c:38:10:adc_get_raw	1
+../Core/Src/adc_app.c:43:10:adc_get_filtered	1

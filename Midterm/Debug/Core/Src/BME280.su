@@ -1,0 +1,9 @@
+../Core/Src/BME280.c:24:12:bme280_select_address	32	static
+../Core/Src/BME280.c:43:6:TrimRead	56	static
+../Core/Src/BME280.c:72:5:BME280_Init	48	static
+../Core/Src/BME280.c:127:12:BME280ReadRaw	32	static
+../Core/Src/BME280.c:147:6:BME280_WakeUP	32	static
+../Core/Src/BME280.c:160:16:BME280_compensate_T_int32	32	static
+../Core/Src/BME280.c:170:17:BME280_compensate_P_int64	328	static
+../Core/Src/BME280.c:194:17:BME280_compensate_H_int32	24	static
+../Core/Src/BME280.c:211:6:BME280_Measure	8	static

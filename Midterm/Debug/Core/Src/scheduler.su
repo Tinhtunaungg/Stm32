@@ -1,0 +1,2 @@
+../Core/Src/scheduler.c:8:6:scheduler_init	8	static
+../Core/Src/scheduler.c:13:6:scheduler_10hz	16	static

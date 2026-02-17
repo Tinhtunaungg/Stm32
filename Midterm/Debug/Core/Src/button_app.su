@@ -1,0 +1,6 @@
+../Core/Src/button_app.c:10:6:button_app_init	4	static
+../Core/Src/button_app.c:17:6:button_exti_callback	24	static
+../Core/Src/button_app.c:35:9:button_get_mode	4	static
+../Core/Src/button_app.c:40:6:button_set_mode	16	static
+../Core/Src/button_app.c:45:6:button_consume_local_press	16	static,ignoring_inline_asm
+../Core/Src/button_app.c:57:10:button_get_last_local_press_tick	4	static

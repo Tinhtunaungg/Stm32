@@ -1,0 +1,2 @@
+../Core/Src/sensor_packet.c:7:15:sensor_packet_temp_to_i8	24	static
+../Core/Src/sensor_packet.c:35:6:sensor_packet_build	24	static

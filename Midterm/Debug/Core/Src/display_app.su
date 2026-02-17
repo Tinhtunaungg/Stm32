@@ -1,0 +1,2 @@
+../Core/Src/display_app.c:9:6:display_app_show_starting	56	static
+../Core/Src/display_app.c:26:6:display_app_show_runtime	72	static
